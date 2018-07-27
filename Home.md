@@ -28,7 +28,7 @@ Now let's choose the first one and click on "Generate new Wallet"
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
-This is pretty straightforward, we will enter a password which will be used to create a series of of private keys based on the seed words which will be provided by the web wallet.
+This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet.
 
 Receive
 
