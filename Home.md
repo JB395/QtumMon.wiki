@@ -25,13 +25,15 @@ The wallet offers 7 ways to generate or restore a wallet.
 
 Now let's choose the first option and click on "GENERATE NEW WALLET". 
 
-This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet. Enter the password and click CONFIRM:
-
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
+This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM. Next click the large green button to download the Key File.
 
+![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
-Receive
+You will need this Key File and the password to reload the wallet, save them safely offline.
+
+=======
 
 Please remember to back up these seed words, you and only you as a user have access to these seed words (Private keys aren't stored on the server, if you lose these seed words you'll lose access to your funds!).
 
