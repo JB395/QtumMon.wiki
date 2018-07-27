@@ -9,9 +9,13 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
-Now, let's click on "generate new wallet"
+The wallet offers 7 ways to generate or restore a wallet.
 
-Receive
+![2. Generate New Wallet](https://i.imgur.com/5LdWl0r.jpg)
+
+Now, let's click on "Generate new Wallet"
+
+![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
 This is pretty straightforward, we will enter a password which will be used to create a series of of private keys based on the seed words which will be provided by the web wallet.
 
