@@ -17,7 +17,7 @@ The wallet offers 7 ways to generate or restore a wallet.
 4. Restore from WIF – restores an address from a private key
 5. Restore from Mobile Wallet – restores an address from 12 seed words from a Qtum mobile wallet
 6. Restore from Key File – restores an address from a Key File created by the web wallet
-7. Restore from Ledger – restores an address from a Ledger hardware wallet
+7. Restore from Ledger – uses a Ledger hardware wallet to sign and verify transactions
 
 ![2. Generate New Wallet](https://i.imgur.com/5LdWl0r.jpg)
 
