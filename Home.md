@@ -35,10 +35,10 @@ The Key File will download to your computer, save the file in a known location. 
 
 The View Wallet Info page will appear, this is our wallet, here we can see:
 
-Address - receiving address for the wallet
-Balance - confirmed coins
-Unconfirmed Balance - coins waiting to be confirmed in the next block
-Private Key - text string which controls this address
+1. Address - receiving address for the wallet
+2. Balance - confirmed coins
+3. Unconfirmed Balance - coins waiting to be confirmed in the next block
+4. Private Key - text string which controls this address
 
 ![5. View Wallet Info](https://i.imgur.com/nW88f0h.jpg)
 
@@ -71,16 +71,4 @@ Receive
 We've successfully recovered the wallet, we can see here the address we had originally.
 
 Receive
-
-The Web Wallet gives 7 choices for creating a Qtum wallet:
-
-![7 Choices](https://github.com/JB395/QtumMon/blob/master/Images/7%20Choices.jpg)
-
-1. Generate new Wallet - creates a random address with a Key File
-2. Create from Mnemonic - creates 12 random seed words and a random address
-3. Restore from Mnemonic - restores an address from another wallet by entering 12 seed words
-4. Restore from WIF - restores an address by entering a private key
-5. Restore from Mobile Wallet - restores an address by entering 12 seed words from a Qtum mobile wallet
-6. Restore from Key File - restores an address from a previously saved Key File
-7. Restore from Ledger - restores an address from a Ledger hardware wallet
 
