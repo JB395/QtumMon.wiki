@@ -42,7 +42,7 @@ The View Wallet Info page will appear, this is our wallet, here we can see:
 
 ![5. View Wallet Info](https://i.imgur.com/nW88f0h.jpg)
 
-=======
+
 
 Please remember to back up these seed words, you and only you as a user have access to these seed words (Private keys aren't stored on the server, if you lose these seed words you'll lose access to your funds!).
 
