@@ -21,7 +21,7 @@ The wallet offers 7 ways to generate or restore a wallet.
 
 ![2. Generate New Wallet](https://i.imgur.com/5LdWl0r.jpg)
 
-## Generate New Wallet
+### 1. Generate New Wallet
 
 Now let's choose the first one and click on "GENERATE NEW WALLET". 
 
