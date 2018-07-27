@@ -31,7 +31,16 @@ This is pretty straightforward, we will enter a password which will be used to c
 
 ![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
-You will need this Key File and the password to reload the wallet, save them safely offline.
+The Key File will download to your computer, save the file in a known location. You will need this Key File and the password to reload the wallet, save them safely offline.
+
+The View Wallet Info page will appear, this is our wallet, here we can see:
+
+Address - receiving address for the wallet
+Balance - confirmed coins
+Unconfirmed Balance - coins waiting to be confirmed in the next block
+Private Key - text string which controls this address
+
+![5. View Wallet Info](https://i.imgur.com/nW88f0h.jpg)
 
 =======
 
@@ -43,11 +52,7 @@ Here we're forced to enter the seed words manually to make sure we backed them u
 
 Receive
 
-This is our wallet, here we can see:
 
-Public key
-Balance
-Private key
 Receive
 
 You can always back up your private key itself, that's where your funds will go and it's very important. Please make sure to use paper backups
