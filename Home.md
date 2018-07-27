@@ -1,5 +1,5 @@
-IMPORTANT!
-When using a web wallet like this one, please make 100% sure that you're entering the right URL which is
+**IMPORTANT!**
+**When using a web wallet like this one, please make 100% sure that you're entering the right URL which is**
 
 https://qtumwallet.org
 
