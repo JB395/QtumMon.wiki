@@ -5,9 +5,19 @@ https://qtumwallet.org
 
 There is no other URL being used for the web wallet, please be safe.
 
+Welcome to the Qtum web wallet wiki which will show 
+
+* how to generate a new wallet or restore addresses from other wallets
+* how to send and receive QTUM coins
+* how to send and receive QRC20 tokens
+* how to add a new QRC20 token to the wallet
+* (future) how to publish smart contracts
+
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
+
+# Generate New Wallet - Restore Wallet
 
 There are 7 ways to generate or restore a wallet.
 
