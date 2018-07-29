@@ -5,6 +5,8 @@ https://qtumwallet.org
 
 There is no other URL being used for the web wallet, please be safe and verify the green padlock with "Secure" which validates the site:
 
+![Secure Site](https://i.imgur.com/r6Vs8ou.jpg)
+
 Welcome to the Qtum web wallet wiki which will show 
 
 * how to generate a new wallet or restore addresses from other wallets
