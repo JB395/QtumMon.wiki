@@ -3,7 +3,7 @@
 
 https://qtumwallet.org
 
-There is no other URL being used for the web wallet, please be safe and verify the green padlock which validates the site:
+There is no other URL being used for the web wallet, please be safe and verify the green padlock with "Secure" which validates the site:
 
 Welcome to the Qtum web wallet wiki which will show 
 
