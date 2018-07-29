@@ -54,6 +54,21 @@ The View Wallet Info page will appear, this is our wallet, here we can see:
 
 ![5. View Wallet Info](https://i.imgur.com/nW88f0h.jpg)
 
+### 2. Create from Mnemonic
+
+Click on "Create from Mnemonic", "GENERATE NEW WALLET", enter a password and click "CONFIRM". The wallet will create a new address from 12 random seed words:
+
+![6. Generate Seed Words](https://i.imgur.com/ioGSwbq.jpg)
+
+Please remember to save these seed words, you and only you as a user have access to these seed words (seed words and private keys aren't stored on the server, if you lose these seed words you'll lose access to your funds!).
+
+Click on the blue button "I HAVE REMEMBERED ALL. LET'S CHECK", enter your password, re-enter the seed words and click "CONFIRM":
+
+![7. Confirm Seed Words](https://i.imgur.com/1ClZwHq.jpg)
+
+
+
+
 
 # Send and Receive QTUM Coins
 
@@ -77,7 +92,7 @@ The View Wallet Info page will appear, this is our wallet, here we can see:
 
 
 
-Please remember to back up these seed words, you and only you as a user have access to these seed words (Private keys aren't stored on the server, if you lose these seed words you'll lose access to your funds!).
+
 
 Receive
 
