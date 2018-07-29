@@ -66,9 +66,9 @@ Click on the blue button "I HAVE REMEMBERED ALL. LET'S CHECK", enter your passwo
 
 ![7. Confirm Seed Words](https://i.imgur.com/1ClZwHq.jpg)
 
+Then you will see the View Wallet Info screen as shown above. You may want to download a backup Key File for the wallet by clicking "Dump as Key File" which will give another way to restore the wallet as described in option 6 below.
 
-
-
+### 3. Restore from Mnemonic
 
 # Send and Receive QTUM Coins
 
