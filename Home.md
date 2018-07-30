@@ -76,16 +76,15 @@ For Restore from Mnemonic you will enter the seed words saved in step 2 above to
 
 After entering a new password you will see the View Wallet Info page.
 
-# Send and Receive QTUM Coins
-
 ### 4. Restore from WIF
 
 This choice allows restoring the wallet from a Wallet Input Format (WIF) private key such as private keys from the web wallet, Qtum Core wallet or Qtum Electrum wallet. 
 
 
- 
 
 
+
+# Send and Receive QTUM Coins
 
 
 # Send and Receive QRC20 Tokens
