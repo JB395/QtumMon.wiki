@@ -70,6 +70,10 @@ Then you will see the View Wallet Info screen as shown above. You may want to do
 
 ### 3. Restore from Mnemonic
 
+For Restore from Mnemonic you will enter the seed words saved in step 2 above to restore the wallet. Make sure you enter the seed words correctly (with no typos or additional blank spaces) and double check the address created.
+
+
+
 # Send and Receive QTUM Coins
 
 Use this option to restore the wallet using seed words from the web wallet, 
