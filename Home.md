@@ -72,7 +72,7 @@ Then you will see the View Wallet Info screen as shown above. You may want to do
 
 # Send and Receive QTUM Coins
 
-
+Use this option to restore the wallet using seed words from the web wallet, 
 
 
 
