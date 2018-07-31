@@ -82,7 +82,7 @@ This choice allows restoring the wallet from a Wallet Input Format (WIF) private
 
 Select Restore from WIF, enter the private key and click CONFIRM.
 
-
+![9. Restore from WIF](https://i.imgur.com/UxnrajH.jpg)
 
 The View Wallet Info page will show. You may want to backup the wallet using Dump As Key File.
 
