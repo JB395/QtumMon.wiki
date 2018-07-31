@@ -62,7 +62,7 @@ Click on "Create from Mnemonic", "GENERATE NEW WALLET", enter a password and cli
 
 Please remember to save these seed words, you and only you as a user have access to these seed words (seed words and private keys aren't stored on the server, if you lose these seed words you'll lose access to your funds!).
 
-Click on the blue button "I HAVE REMEMBERED ALL. LET'S CHECK", enter your password, re-enter the seed words and click "CONFIRM":
+Next you have to enter the seed words manually to make sure you backed them up. Click on the blue button "I HAVE REMEMBERED ALL. LET'S CHECK", enter your password, re-enter the seed words and click "CONFIRM":
 
 ![7. Confirm Seed Words](https://i.imgur.com/1ClZwHq.jpg)
 
@@ -88,6 +88,11 @@ The View Wallet Info page will show. You may want to backup the wallet using Dum
 
 ### 5. Restore from Mobile Wallet 
 
+Restore from Mobile Wallet allows restoring a wallet address from a Qtum mobile wallet, Qbao wallet, or the Qtum Electrum wallet if it was initialized to be compatible with the Qtum mobile wallets.
+
+Select Restore from Mobile Wallet and enter the 12 seed words from your mobile wallet. Enter the words carefully in lower case (never in UPPERCASE) and make sure there are no blank spaces after the words, and click CONFIRM:
+
+
 
 # Send and Receive QTUM Coins
 
@@ -108,15 +113,6 @@ The View Wallet Info page will show. You may want to backup the wallet using Dum
 
 
 
-
-Receive
-
-Here we're forced to enter the seed words manually to make sure we backed them up
-
-Receive
-
-
-Receive
 
 You can always back up your private key itself, that's where your funds will go and it's very important. Please make sure to use paper backups
 
