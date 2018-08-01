@@ -96,7 +96,7 @@ Select Restore from Mobile Wallet and enter the 12 seed words from your mobile w
 
 Next choose the address to restore, it will probably be the top address unless you were using multiple addresses on your mobile. If you don't see the correct address, reenter the seed words carefully. Click CHOOSE for the desired address:
 
-![11. Choose Address EN](https://i.imgur.com/asugtZk.jpg)
+![11. Choose Address EN](https://i.imgur.com/tUo4mGY.jpg)
 
 The View Wallet Info page will show. You may want to backup the wallet using Dump As Key File.
 
