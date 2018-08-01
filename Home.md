@@ -74,7 +74,7 @@ For Restore from Mnemonic you will enter the seed words saved in step 2 above to
 
 ![8. Enter Seed Words](https://i.imgur.com/DAU5res.jpg)
 
-After entering a new password you will see the View Wallet Info page.
+After entering a new password you will see the View Wallet Info page. You may want to backup the wallet using Dump As Key File.
 
 ### 4. Restore from WIF
 
@@ -91,6 +91,18 @@ The View Wallet Info page will show. You may want to backup the wallet using Dum
 Restore from Mobile Wallet allows restoring a wallet address from a Qtum mobile wallet, Qbao wallet, or the Qtum Electrum wallet if it was initialized to be compatible with the Qtum mobile wallets.
 
 Select Restore from Mobile Wallet and enter the 12 seed words from your mobile wallet. Enter the words carefully in lower case (never in UPPERCASE) and make sure there are no blank spaces after the words, and click CONFIRM:
+
+![10. Restore from Mobile Wallet EN](https://i.imgur.com/4BS3jFi.jpg)
+
+Next choose the address to restore, it will probably be the top address unless you were using multiple addresses on your mobile. If you don't see the correct address, reenter the seed words carefully. Click CHOOSE for the desired address:
+
+![11. Choose Address EN](https://i.imgur.com/asugtZk.jpg)
+
+The View Wallet Info page will show. You may want to backup the wallet using Dump As Key File.
+
+### 6. Restore from Key File
+
+
 
 
 
