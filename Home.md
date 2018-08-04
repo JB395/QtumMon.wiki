@@ -113,27 +113,27 @@ Save your key files in a safe know location, and back them up offline. The key f
 To use your Ledger Nano S or Ledger Blue with Qtum, you will first need to run the Ledger Manager and install the Qtum app with these instructions:
 https://support.ledgerwallet.com/hc/en-us/articles/115003776913-Install-and-use-Qtum-QTUM-
 
-13
+![13. Qtum App EN](https://i.imgur.com/th4IymV.jpg)
 
 On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN and open the Qtum app, then click CONNECT.
 
-14
+![14. Restore from Ledger EN](https://i.imgur.com/1wSYpgR.jpg)
 
 On the Restore from Ledger page, click on the green padlock icon to select the default path.
 
-15
+![15. Choose Path Default EN](https://i.imgur.com/3IErrFG.jpg)
 
 On the Default path m/44’/88’/0’/0 page choose the address you want to use by clicking on the green padlock icon. This will probably be the top address unless you made other address choices in the Ledger Live wallet.
 
-16
+![16. Choose Address EN](https://i.imgur.com/2M4XSCb.jpg)
 
 The View Wallet Info page will show. Notice that using the Ledger there is not the option to see or copy the private key because the Ledger hardware wallet manages the private keys and does not send any to your computer.
 
-17
+![17. View Wallet Info EN](https://i.imgur.com/LiJRR7C.jpg)
 
 You can send QRC20 tokens to an address managed by the Ledger wallet, such as Ledger Live, but the Ledger wallet does not currently (August 2018) allow display or management of QRC20 tokens. You can use Restore from Ledger with the web wallet to display and manage QRC20 tokens held in your Ledger address, in which case the View Wallet Info page will show these tokens.
 
-18
+![18. View Wallet Info QRC20 EN](https://i.imgur.com/w2L5VPS.jpg)
 
 
 
