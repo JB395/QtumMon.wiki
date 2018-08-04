@@ -115,7 +115,7 @@ https://support.ledgerwallet.com/hc/en-us/articles/115003776913-Install-and-use-
 
 ![13. Qtum App EN](https://i.imgur.com/th4IymV.jpg)
 
-On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN and open the Qtum app, then click CONNECT.
+On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN code and open the Qtum app, then click CONNECT.
 
 ![14. Restore from Ledger EN](https://i.imgur.com/1wSYpgR.jpg)
 
