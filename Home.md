@@ -102,9 +102,11 @@ The View Wallet Info page will show. You may want to backup the wallet using Dum
 
 ### 6. Restore from Key File
 
+Click on Restore from Key File, UPLOAD, select the key file to upload and click Open. Enter your password and click CONFIRM. The View Wallet Info page will show.
 
+![12. Restore from Key File EN](https://i.imgur.com/xcaPvzh.jpg)
 
-
+Save your key files in a safe know location, and back them up offline. The key file name will have a format like "1529379436736.txt" where the number is the file creation time as unix epoch time in milliseconds.  
 
 # Send and Receive QTUM Coins
 
