@@ -139,6 +139,14 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 # Receive and Send QTUM Coins
 
+### Receive
+
+You can receive coins for the web wallet by sending them to the address of the wallet. Before you do that make sure you can close and reopen the wallet with that same receive address. Using Dump as Key File and Restore from Key File is a safe way to do this. Using Restore from seed words to reopen the wallet is more risky because entering a typo will create a different random address. 
+
+When you send coins to the wallet they will appear as Unconfirmed Transactions until the next block publishes. 
+
+19.
+
 
 # Send and Receive QRC20 Tokens
 
