@@ -143,9 +143,32 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with that same receive address. Using Dump as Key File and Restore from Key File is a safe way to do this. Using Restore from seed words to reopen the wallet is more risky because entering a typo will create a different random address. 
 
-On the View Wallet Info page click on the address COPY button and paste the receiving address into the sending wallet. When you send coins to the wallet they will appear as Unconfirmed Balance until the next block publishes. 
+On the View Wallet Info page click on the address COPY button and then paste this address as the receiving address in the sending wallet or account, and send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu "View Wallet Txs" to see the receiving transaction. 
 
-19.
+19. View Wallet Txs
+
+### Send
+
+From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you know a good value) and click CONFIRM.
+
+20. Send tokens EN
+
+The “Please enter address again (Double check)” page will show. Copy and paste the receiving address into the “Address” field and click CONFIRM.
+
+21. Please enter address again... EN
+
+The “You are going to send…” page will show, click on CONFIRM.
+
+22. You are going to send... EN
+
+At the bottom of the screen you will see the green confirmation bar with a link to show the transaction in the Explorer. 
+
+23. Successful send EN
+
+The View Wallet Info page will show an Unconfirmed balance for the amount (+ fee) being sent. 
+After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction in the “View Wallet Txs” page.
+
+24. View Wallet Txs EN
 
 
 # Send and Receive QRC20 Tokens
