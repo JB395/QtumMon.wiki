@@ -10,7 +10,7 @@ There is no other URL being used for the web wallet, please be safe and verify t
 Welcome to the Qtum web wallet wiki which will show 
 
 * How to generate a new wallet or restore addresses from other wallets
-* How to send and receive QTUM coins
+* How to receive and send QTUM coins
 * How to send and receive QRC20 tokens
 * How to add a new QRC20 token to the wallet
 * (future) How to publish smart contracts
@@ -137,7 +137,7 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 
 
-# Send and Receive QTUM Coins
+# Receive and Send QTUM Coins
 
 
 # Send and Receive QRC20 Tokens
