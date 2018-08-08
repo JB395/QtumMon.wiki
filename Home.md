@@ -151,24 +151,23 @@ On the View Wallet Info page click on the address COPY button and then paste thi
 
 From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you know a good value) and click CONFIRM.
 
-20. Send tokens EN
+![20. Send tokens EN](https://i.imgur.com/GpzinKD.jpg)
 
 The “Please enter address again (Double check)” page will show. Copy and paste the receiving address into the “Address” field and click CONFIRM.
 
-21. Please enter address again... EN
+![21. Please enter address again... EN](https://i.imgur.com/db4zBHD.jpg)
 
 The “You are going to send…” page will show, click on CONFIRM.
 
-22. You are going to send... EN
+![22. You are going to send... EN](https://i.imgur.com/v3zoaka.jpg)
 
 At the bottom of the screen you will see the green confirmation bar with a link to show the transaction in the Explorer. 
 
-23. Successful send EN
+![23. Successful send EN](https://i.imgur.com/fqqIIce.jpg)
 
 The View Wallet Info page will show an Unconfirmed balance for the amount (+ fee) being sent. 
 After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction in the “View Wallet Txs” page.
 
-24. View Wallet Txs EN
 
 
 # Send and Receive QRC20 Tokens
