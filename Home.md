@@ -145,7 +145,7 @@ You can receive coins for the web wallet by sending them to the address of the w
 
 On the View Wallet Info page click on the address COPY button and then paste this address as the receiving address in the sending wallet or account, and send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu "View Wallet Txs" to see the receiving transaction. 
 
-19. View Wallet Txs
+![19. View Wallet Txs EN](https://i.imgur.com/xjIFSvx.jpg)
 
 ### Send
 
