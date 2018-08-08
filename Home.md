@@ -23,7 +23,7 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 There are 7 ways to generate or restore a wallet.
 
-1. Generate new Wallet – creates a random address and downloads a Key File
+1. [Generate new Wallet](https://github.com/JB395/QtumMon/wiki#1-generate-new-wallet) – creates a random address and downloads a Key File
 2. Create from Mnemonic – creates 12 random seed words and a random address
 3. Restore from Mnemonic – restores an address using 12 seed words from a desktop wallet
 4. Restore from WIF – restores an address from a private key
