@@ -106,7 +106,7 @@ Click on Restore from Key File, UPLOAD, select the key file to upload and click 
 
 ![12. Restore from Key File EN](https://i.imgur.com/xcaPvzh.jpg)
 
-Save your key files in a safe know location, and back them up offline. The key file name will have a format like "1529379436736.txt" where the number is the file creation time as unix epoch time in milliseconds.  
+Save your key files in a safe known location, and back them up offline. The key file name will have a format like "1529379436736.txt" where the number is the file creation time as unix epoch time in milliseconds.  
 
 ### 7. Restore from Ledger
 
