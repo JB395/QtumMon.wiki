@@ -141,7 +141,7 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 ### Receive
 
-You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with that same receive address. Using Dump as Key File and Restore from Key File is a safe way to do this. Using Restore from seed words to reopen the wallet is more risky because entering a typo om the seed words or password will create an unexpected random address. 
+You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with that same receive address. Using Dump as Key File and Restore from Key File is a safe way to do this. Using Restore from seed words to reopen the wallet is more risky because entering a typo for the seed words or password will create an unexpected random address. 
 
 On the View Wallet Info page click on the address COPY button and then paste this address as the receiving address in the sending wallet or account, and send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu "View Wallet Txs" to see the receiving transaction. 
 
