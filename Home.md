@@ -168,39 +168,29 @@ At the bottom of the screen you will see the green confirmation bar with a link 
 The View Wallet Info page will show an Unconfirmed balance for the amount (+ fee) being sent. 
 After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction in the “View Wallet Txs” page.
 
-
-
 # Send and Receive QRC20 Tokens
 
+As with receiving QTUM coins, make sure you can back up the wallet using “Dump as Key File”, and then reopen to the same address using “Restore from Key File”.
 
+To receive QRC20 tokens, copy the wallet receiving address, paste this address into the sending wallet or exchange, and send the tokens. Note that like QTUM coins, QRC20 tokens are actually stored in the blockchain, and the wallet gives a way to manage the coins/tokens. After the next block publishes, reload the wallet to see the tokens:
+
+24. Receive QRC20 Tokens EN
+
+### Send QRC20 Tokens
+
+To send QRC20 tokens you must have sufficient QTUM in the address tied to that token. The default fee for sending tokens is 0.00000040 gas price x 250,000 gas = 0.1 QTUM plus the default transaction fee of 0.01 QTUM, for a total fee of 0.11 QTUM. 
+
+25. Send QRC20 Tokens EN
 
 # Adding a QRC20 Token
 
+The web wallet will automatically manage popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract address using the XXXX button at the bottom of the Coin/Token drop down:
 
+24. Add QRC20 Token EN
 
+For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract address into the …. The new token will persist for 30 days, after which you can read it if needed.
+
+25. qtum.info contract address
 
 # Publishing Smart Contracts (FUTURE)
-
-
-
-
-
-
-
-You can always back up your private key itself, that's where your funds will go and it's very important. Please make sure to use paper backups
-
-Receive
-
-Restore from backup
-Restoring from backup is quite simple, however, please make sure to enter your password correctly (the same one your entered when creating the wallet) if you enter another password, the wallet will create a new address, so please make sure to enter the correct password.
-
-Receive
-
-Here we entered our seed words, and when we click on confirm we're prompted to enter the password, AGAIN please make sure to enter the correct password, otherwise the restore won't work.
-
-Receive
-
-We've successfully recovered the wallet, we can see here the address we had originally.
-
-Receive
 
