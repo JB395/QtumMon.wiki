@@ -9,6 +9,7 @@ There is no other URL being used for the web wallet, please be safe and verify t
 
 Welcome to the Qtum web wallet wiki which will show 
 
+* Introduction to the web wallet
 * How to generate a new wallet or restore addresses from other wallets
 * How to receive and send QTUM coins
 * How to send and receive QRC20 tokens
@@ -18,6 +19,16 @@ Welcome to the Qtum web wallet wiki which will show
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
+
+# Introduction to the web wallet
+
+The Qtum web wallet runs in your browser and connects to the Qtum network through full nodes. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is your responsibility.
+
+The web wallet may be launched by navigating to the ... Select the keyboard icon and scroll down and click the button "Visit Site". Welcome to the Qtum web wallet!
+
+0. Lunching the web wallet
+
+The left panel will show the menu with various options to create or restore a wallet. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page allows viewing and management of the wallet assets.
 
 # Generate New Wallet - Restore Wallet
 
