@@ -183,7 +183,9 @@ After the transaction is published in the next block you can reload the wallet t
 
 As with receiving QTUM coins, make sure you can back up the wallet using “Dump as Key File”, and then reopen to the same address using “Restore from Key File”.
 
-To receive QRC20 tokens, copy the wallet receiving address, paste this address into the sending wallet or exchange, and send the tokens. Note that like QTUM coins, QRC20 tokens are actually stored in the blockchain, and the wallet gives a way to manage the coins/tokens. After the next block publishes, reload the wallet to see the tokens:
+### Receive QRC20 Tokens
+
+To receive QRC20 tokens, on the web wallet View Wallet Info page copy the Address by clicking the "COPY" button, paste this address into the sending wallet or exchange, and send the tokens. Note that like QTUM coins, QRC20 tokens are actually stored in the blockchain, and the wallet gives a way to manage the coins/tokens. After the next block publishes, reload the wallet to see the tokens:
 
 24. Receive QRC20 Tokens EN
 
@@ -195,13 +197,12 @@ To send QRC20 tokens you must have sufficient QTUM in the address tied to that t
 
 # Adding a QRC20 Token
 
-The web wallet will automatically manage popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract address using the XXXX button at the bottom of the Coin/Token drop down:
+The web wallet will automatically manage popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract address using the "More..." button at the bottom of the Coin/Token drop down:
 
-24. Add QRC20 Token EN
+26. Add QRC20 Token EN
 
-For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract address into the …. The new token will persist for 30 days, after which you can read it if needed.
+For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract address into the …. The new token will persist for 30 days, after which you can add it again if needed.
 
-25. qtum.info contract address
+27. qtum.info contract address
 
-# Publishing Smart Contracts (FUTURE)
 
