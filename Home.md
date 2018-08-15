@@ -18,6 +18,7 @@ Welcome to the Qtum web wallet wiki which will show
 
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
 
+1.
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
 # Introduction to the web wallet
@@ -28,7 +29,13 @@ The web wallet may be launched by navigating to the ... Select the keyboard icon
 
 0. Lunching the web wallet
 
-The left panel will show the menu with various options to create or restore a wallet. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page allows viewing and management of the wallet assets.
+The left panel will show the menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page presents forms for data entry, viewing and management of the wallet assets.
+
+To launch the web wallet, on the site https://qtumeco.wallet click “Web”, then scroll down and select “Visit Website”.
+
+1B 
+
+The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the network before restoring a wallet address.
 
 # Generate New Wallet - Restore Wallet
 
