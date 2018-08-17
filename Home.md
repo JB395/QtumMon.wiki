@@ -194,22 +194,30 @@ As with receiving QTUM coins, make sure you can back up the wallet using “Dump
 
 To receive QRC20 tokens, on the web wallet View Wallet Info page copy the Address by clicking the "COPY" button, paste this address into the sending wallet or exchange, and send the tokens. Note that like QTUM coins, QRC20 tokens are actually stored in the blockchain, and the wallet gives a way to manage the coins/tokens. After the next block publishes, reload the wallet to see the tokens:
 
-24. Receive QRC20 Tokens EN
+![24. Receive QRC20 Tokens EN](https://i.imgur.com/pozYh4S.jpg)
 
 ### Send QRC20 Tokens
 
 To send QRC20 tokens you must have sufficient QTUM in the address tied to that token. The default fee for sending tokens is 0.00000040 gas price x 250,000 gas = 0.1 QTUM plus the default transaction fee of 0.01 QTUM, for a total fee of 0.11 QTUM. 
 
-25. Send QRC20 Tokens EN
+![25. Send QRC20 Token EN](https://i.imgur.com/ttRyUqK.jpg)
 
 # Adding a QRC20 Token
 
 The web wallet will automatically manage popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract address using the "More..." button at the bottom of the Coin/Token drop down:
 
-26. Add QRC20 Token EN
+![26. Add QRC20 Token EN](https://i.imgur.com/PSCBSjP.jpg)
 
-For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract address into the …. The new token will persist for 30 days, after which you can add it again if needed.
+For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract "Address Hash". The new token will persist for 30 days, after which you can add it again if needed.
 
-27. qtum.info contract address
+![27. Copy Address Hash EN](https://i.imgur.com/fW00puB.jpg)
 
+Paste this Address Hash into the "Token Contract Address" field and click Search.
 
+![28. Enter Address Hash EN](https://i.imgur.com/i8vYHE4.jpg)
+
+The contract details should fill and, and you can click XXXXX to add the token to your wallet. 
+
+This short video shows how to add a QRC20 token.
+
+![29. How to add a QRC20 Token](https://imgur.com/qdD3Y0k)
