@@ -44,7 +44,7 @@ There are 7 ways to generate or restore a wallet.
 2. Create from Mnemonic – creates 12 random seed words and a random address
 3. Restore from Mnemonic – restores an address using 12 seed words from a desktop wallet
 4. Restore from WIF – restores an address from a private key
-5. Restore from Mobile Wallet – restores an address from 12 seed words from a Qtum mobile wallet
+5. Restore from Mobile Wallet – restores an address from 12 seed words from a compatible mobile wallet
 6. Restore from Key File – restores an address from a Key File created by the web wallet
 7. Restore from Ledger – uses a Ledger hardware wallet to sign and verify transactions
 
