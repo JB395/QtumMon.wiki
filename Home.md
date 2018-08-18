@@ -28,13 +28,13 @@ The web wallet may be launched by navigating to the site listed above and clicki
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
-Scroll down and click “Visit Website”.click the button "Visit Site". 
+Scroll down and click “Visit Website”. 
 
 ![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
-Welcome to the Qtum web wallet! The left panel will show the menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page presents forms for data entry, viewing and management of the wallet assets.
+Welcome to the Qtum web wallet! The left panel will show the menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
 
-The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the network before restoring a wallet address.
+The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network before restoring a wallet or entering passwords.
 
 # Generate New Wallet - Restore Wallet
 
@@ -144,7 +144,7 @@ On the Default path m/44’/88’/0’/0 page choose the address you want to use
 
 ![16. Choose Address EN](https://i.imgur.com/2M4XSCb.jpg)
 
-The View Wallet Info page will show. Notice that using the Ledger there is not the option to see or copy the private key because the Ledger hardware wallet manages the private keys and does not send any to your computer.
+The View Wallet Info page will show. Notice that using the Ledger there is not the option to see or copy the private key because the Ledger hardware wallet manages the private keys and does not send any to your computer. The Restore from Ledger option is not available for Testnet.
 
 ![17. View Wallet Info EN](https://i.imgur.com/LiJRR7C.jpg)
 
