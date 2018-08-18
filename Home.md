@@ -18,7 +18,6 @@ Welcome to the Qtum web wallet wiki which will show
 
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
 
-1.
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
 # Introduction to the web wallet
