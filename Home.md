@@ -24,15 +24,15 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
 
-The web wallet may be launched by navigating to the ... Select the keyboard icon and scroll down and click the button "Visit Site". Welcome to the Qtum web wallet!
+The web wallet may be launched by navigating to the site listed above and clicking on the "Web" botton.
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
-The left panel will show the menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page presents forms for data entry, viewing and management of the wallet assets.
-
-To launch the web wallet, on the site https://qtumeco.wallet click “Web”, then scroll down and select “Visit Website”.
+Scroll down and click “Visit Website”.click the button "Visit Site". 
 
 ![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
+
+Welcome to the Qtum web wallet! The left panel will show the menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the page presents forms for data entry, viewing and management of the wallet assets.
 
 The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the network before restoring a wallet address.
 
