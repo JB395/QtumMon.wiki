@@ -22,11 +22,11 @@ Welcome to the Qtum web wallet user documentation which will show
 
 The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
 
-The web wallet may be launched by navigating to the site listed above and clicking on the `Web` button:
+The web wallet may be launched by navigating to the site listed above and clicking on the ` Web ` button:
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
-Scroll down and click the large blue `Visit Website` button: 
+Scroll down and click the large blue ` Visit Website ` button: 
 
 ![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
@@ -34,9 +34,9 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
-Welcome to the Qtum web wallet! As shown below the left panel gives a menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
+Welcome to the Qtum web wallet! As shown below the left panel gives a menu with various options to create or restore a wallet, and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
 
-The menu choice “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
+The menu option ` Settings ` will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
 
 ***
 
