@@ -52,7 +52,7 @@ There are 7 ways to generate or restore a wallet.
 
 ### 1. Generate New Wallet
 
-Now let's choose the first option on the screen above and click on "GENERATE NEW WALLET". Next we will enter a password which will be used to create a series of private keys provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM: 
+Now let's choose the first option on the screen above and click on "GENERATE NEW WALLET". Next we will enter a password which will be used to create a series of private keys provided by the web wallet. Write down a new long and strong password, enter the password and click "CONFIRM": 
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
@@ -97,17 +97,17 @@ After entering a new password you will see the View Wallet Info page. You may wa
 
 This choice allows restoring the wallet from a Wallet Input Format (WIF) private key such as from the web wallet, Qtum Core wallet or Qtum Electrum wallet. A WIF private key will be 52 characters long and has error checking and encoding (to reduce size) as compared with an original private key, which would be 64 hexadecimal characters.
 
-Select Restore from WIF, enter the private key and click CONFIRM:
+Select Restore from WIF, enter the private key and click "CONFIRM":
 
 ![9. Restore from WIF](https://i.imgur.com/UxnrajH.jpg)
 
-The View Wallet Info page will show. You may want to backup the wallet using Dump As Key File.
+The View Wallet Info page will be displayed. You may want to backup the wallet using Dump As Key File.
 
 ### 5. Restore from Mobile Wallet 
 
 Restore from Mobile Wallet allows restoring a wallet address from a Qtum mobile wallet, Qbao wallet, or the Qtum Electrum wallet if it was initialized to be compatible with the Qtum mobile wallets.
 
-Select Restore from Mobile Wallet and enter the 12 seed words from your mobile wallet. Enter the words carefully in lower case (never in UPPERCASE) and make sure there are no blank spaces after the words, and click CONFIRM:
+Select Restore from Mobile Wallet and enter the 12 seed words from your mobile wallet. Enter the words carefully in lower case (never in UPPERCASE) and make sure there are no blank spaces after the words, and click "CONFIRM":
 
 ![10. Restore from Mobile Wallet EN](https://i.imgur.com/4BS3jFi.jpg)
 
@@ -115,11 +115,11 @@ Next choose the address to restore, it will probably be the top address unless y
 
 ![11. Choose Address EN](https://i.imgur.com/tUo4mGY.jpg)
 
-The View Wallet Info page will show. You may want to backup the wallet using Dump As Key File.
+The View Wallet Info page will be displayed. You may want to backup the wallet using Dump As Key File.
 
 ### 6. Restore from Key File
 
-Click on Restore from Key File, UPLOAD, select the key file to upload and click Open. Enter your password and click CONFIRM. The View Wallet Info page will be displayed.
+Click on Restore from Key File, UPLOAD, select the key file to upload and click Open. Enter your password and click "CONFIRM". The View Wallet Info page will be displayed.
 
 ![12. Restore from Key File EN](https://i.imgur.com/xcaPvzh.jpg)
 
@@ -164,15 +164,15 @@ On the View Wallet Info page click on the address COPY button and then paste thi
 
 ### Send
 
-From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you understand how to do this) and click CONFIRM:
+From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you understand how to do this) and click "CONFIRM":
 
 ![20. Send tokens EN](https://i.imgur.com/GpzinKD.jpg)
 
-The “Please enter address again (Double check)” page will show. Copy and paste the receiving address into the “Address” field and click CONFIRM:
+The “Please enter address again (Double check)” page will be displayed. Copy and paste the receiving address into the “Address” field and click "CONFIRM":
 
 ![21. Please enter address again... EN](https://i.imgur.com/db4zBHD.jpg)
 
-The “You are going to send…” page will show, click CONFIRM:
+The “You are going to send…” page will be displayed, click "CONFIRM":
 
 ![22. You are going to send... EN](https://i.imgur.com/v3zoaka.jpg)
 
@@ -180,7 +180,7 @@ At the bottom of the screen you will see the green confirmation bar with a link 
 
 ![23. Successful send EN](https://i.imgur.com/fqqIIce.jpg)
 
-The View Wallet Info page will show an Unconfirmed balance for the amount (+ fee) being sent. 
+The View Wallet Info page will display an Unconfirmed balance for the amount (+ fee) being sent. 
 After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction in the “View Wallet Txs” page.
 
 # Send and Receive QRC20 Tokens
