@@ -7,7 +7,7 @@ There is no other URL being used for the web wallet, please be safe and verify t
 
 ![0. Secure Site](https://i.imgur.com/yaCSQSu.jpg)
 
-Welcome to the Qtum web wallet wiki which will show 
+Welcome to the Qtum web wallet user documentation which will show 
 
 * Introduction to the web wallet
 * How to generate a new wallet or restore addresses from other wallets
