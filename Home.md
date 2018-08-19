@@ -215,7 +215,7 @@ Paste this Address Hash into the "Token Contract Address" field and click Search
 
 The contract details should be displayed on the "Token" page, verify and click "CONFIRM" to add this token to your wallet. 
 
-# How to publish smart contracts
+# How to Publish Smart Contracts
 
 (FUTURE)
 
