@@ -40,8 +40,8 @@ The menu “Settings” will allow selection of language and setting the wallet 
 
 There are 7 ways to generate or restore a wallet.
 
-1. [Generate new Wallet](https://github.com/JB395/QtumMon/wiki#1-generate-new-wallet) – creates a random address and downloads a Key File
-2. Create from Mnemonic – creates 12 random seed words and a random address
+1. [Generate new Wallet](https://github.com/JB395/QtumMon/wiki#1-generate-new-wallet) – creates a new address and downloads a Key File
+2. Create from Mnemonic – creates 12 seed words and a new address
 3. Restore from Mnemonic – restores an address using 12 seed words from a desktop wallet
 4. Restore from WIF – restores an address from a private key
 5. Restore from Mobile Wallet – restores an address from 12 seed words from a compatible mobile wallet
