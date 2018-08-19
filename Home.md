@@ -42,11 +42,11 @@ There are 7 ways to generate or restore a wallet.
 
 1. [Generate new Wallet](https://github.com/JB395/QtumMon/wiki#1-generate-new-wallet) – creates a new address and downloads a Key File
 2. [Create from Mnemonic](https://github.com/JB395/QtumMon/wiki#2-create-from-mnemonic) – creates 12 seed words and a new address
-3. Restore from Mnemonic – restores an address using 12 seed words from a desktop wallet
-4. Restore from WIF – restores an address from a private key
-5. Restore from Mobile Wallet – restores an address from 12 seed words from a compatible mobile wallet
-6. Restore from Key File – restores an address from a Key File created by the web wallet
-7. Restore from Ledger – uses a Ledger hardware wallet to sign and verify transactions
+3. [Restore from Mnemonic](https://github.com/JB395/QtumMon/wiki#3-restore-from-mnemonic) – restores an address using 12 seed words from a desktop wallet
+4. [Restore from WIF](https://github.com/JB395/QtumMon/wiki#4-restore-from-wif) – restores an address from a private key
+5. [Restore from Mobile Wallet](https://github.com/JB395/QtumMon/wiki#5-restore-from-mobile-wallet) – restores an address from 12 seed words from a compatible mobile wallet
+6. [Restore from Key File](https://github.com/JB395/QtumMon/wiki#6-restore-from-key-file) – restores an address from a Key File created by the web wallet
+7. [Restore from Ledger](https://github.com/JB395/QtumMon/wiki#7-restore-from-ledger) – uses a Ledger hardware wallet to sign and verify transactions
 
 ![2. Generate New Wallet](https://i.imgur.com/5LdWl0r.jpg)
 
