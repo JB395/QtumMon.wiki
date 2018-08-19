@@ -211,11 +211,11 @@ To send QRC20 tokens you must have sufficient QTUM coins in the address tied to 
 
 The web wallet will has built in capability for popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract information. For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy the contract _Address Hash_ field: 
 
-![26. Copy Address Hash EN](https://i.imgur.com/PSCBSjP.jpg)
+![26. Copy Address Hash EN](https://i.imgur.com/fW00puB.jpg)
 
 On the web wallet select the menu option **` Send `**, click the drop down next to "QTUM", scroll to the bottom of the the Coin/Token list and click the **` More... `** button:
  
-![27. Add QRC20 Token EN](https://i.imgur.com/fW00puB.jpg)
+![27. Add QRC20 Token EN](https://i.imgur.com/PSCBSjP.jpg)
 
 Paste the Address Hash copied from the Explorer into the _Token Contract Address_ field and click the blue **` SEARCH `** button:
 
