@@ -20,7 +20,6 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
-
 ***
 
 # Introduction to the web wallet
