@@ -34,7 +34,7 @@ Scroll down and click “Visit Website”:
 
 Welcome to the Qtum web wallet! As shown below the left panel gives a menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
 
-The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network before restoring a wallet or entering a password.
+The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
 
 # Generate New Wallet - Restore Wallet
 
