@@ -36,7 +36,7 @@ Scroll down and click “Visit Website”:
 
 Welcome to the Qtum web wallet! As shown below the left panel gives a menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
 
-The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
+The menu choice “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
 
 ***
 
@@ -64,9 +64,9 @@ Next click the large green button to download the Key File:
 
 ![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
-The Key File will download to your computer, save the file in a location you can find again. You will need this Key File and the password to reload the wallet. You may also want to backup this Key File safely offline. If you lose the Key File or password, your wallet will be lost.
+The Key File will download to your computer, save the file in a location you can find again. You will need this Key File and the password to reload the wallet. You may also want to backup this Key File safely offline. If you lose the Key File or password, the funds in your wallet will be lost.
 
-The View Wallet Info page will appear, this is our wallet, here we can see:
+The _View Wallet Info_ page will appear, this is our wallet, here we can see:
 
 1. Address - receiving address for the wallet
 2. Balance - confirmed coins
@@ -87,7 +87,7 @@ Next you have to enter the seed words manually to make sure you backed them up. 
 
 ![7. Confirm Seed Words](https://i.imgur.com/1ClZwHq.jpg)
 
-Then you will see the View Wallet Info screen as shown above. You may want to download a backup Key File for the wallet by clicking "Dump as Key File" which will give another way to restore the wallet as described in option 6 below.
+Then you will see the _View Wallet Info_ page as shown above. You may want to download a backup Key File for the wallet by clicking "Dump as Key File" which will give another way to restore the wallet as described in option 6 below.
 
 ### 3. Restore from Mnemonic
 
@@ -95,7 +95,7 @@ For Restore from Mnemonic you will enter the seed words saved in step 2 above to
 
 ![8. Enter Seed Words](https://i.imgur.com/DAU5res.jpg)
 
-After entering a new password you will see the View Wallet Info page. You may want to backup the wallet using Dump As Key File.
+After entering a new password you will see the _View Wallet Info_ page. You may want to backup the wallet using Dump As Key File.
 
 ### 4. Restore from WIF
 
