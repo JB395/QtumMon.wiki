@@ -95,7 +95,7 @@ For the menu option **` Restore from Mnemonic `** you will enter the seed words 
 
 ![8. Enter Seed Words](https://i.imgur.com/DAU5res.jpg)
 
-After entering a new password you will see the _View Wallet Info_ page. Verify that the expected address was created. You may want to back up the wallet using the menu option **` Dump As Key File `**.
+After entering a new password, you will see the _View Wallet Info_ page. Verify that the expected address was created. You may want to back up the wallet using the menu option **` Dump As Key File `**.
 
 ### 4. Restore from WIF
 
