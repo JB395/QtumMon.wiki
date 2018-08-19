@@ -52,15 +52,15 @@ There are 7 ways to generate or restore a wallet.
 
 ### 1. Generate New Wallet
 
-Now let's choose the first option and click on "GENERATE NEW WALLET": 
+Now let's choose the first option on the screen above and click on "GENERATE NEW WALLET". Next we will enter a password which will be used to create a series of private keys provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM: 
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
-This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM. Next click the large green button to download the Key File:
+Next click the large green button to download the Key File:
 
 ![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
-The Key File will download to your computer, save the file in a known location. You will need this Key File and the password to reload the wallet, save them safely offline.
+The Key File will download to your computer, save the file in a location you can find again. You will need this Key File and the password to reload the wallet. You may also want to backup this Key File safely offline. If you lose the Key File or password, your wallet will be lost.
 
 The View Wallet Info page will appear, this is our wallet, here we can see:
 
