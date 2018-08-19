@@ -26,7 +26,7 @@ The web wallet may be launched by navigating to the site listed above and clicki
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
-Scroll down and click the large blue ` Visit Website ` button: 
+Scroll down and click the large blue **`  Visit Website  `** button: 
 
 ![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
