@@ -150,7 +150,7 @@ The View Wallet Info page will be displayed. Notice that using the Ledger there 
 
 You can send QRC20 tokens to an address managed by the Ledger wallet, such as Ledger Live, but the Ledger wallet does not currently (August 2018) allow display or management of QRC20 tokens. You can use Restore from Ledger with the web wallet to display and manage QRC20 tokens held in your Ledger address, in which case the View Wallet Info page will show these tokens:
 
-![18. View Wallet Info QRC20 EN](https://i.imgur.com/w2L5VPS.jpg)
+![18. View Wallet Info QRC20 EN](https://i.imgur.com/PFktEEy.jpg)
 
 # Receive and Send QTUM Coins
 
