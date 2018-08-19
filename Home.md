@@ -14,25 +14,25 @@ Welcome to the Qtum web wallet user documentation which will show
 * [How to receive and send QTUM coins](https://github.com/JB395/QtumMon/wiki#receive-and-send-qtum-coins)
 * [How to receive and send QRC20 tokens](https://github.com/JB395/QtumMon/wiki#send-and-receive-qrc20-tokens)
 * [How to add a new QRC20 token to the wallet](https://github.com/JB395/QtumMon/wiki#adding-a-qrc20-token)
-* (future) [How to publish smart contracts](https://github.com/JB395/QtumMon/wiki#how-to-publish-smart-contracts)
+* [How to publish smart contracts](https://github.com/JB395/QtumMon/wiki#how-to-publish-smart-contracts) (future)
+
+***
+
+# Introduction to the Web Wallet
+
+The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
+
+The web wallet may be launched by navigating to the site listed above and clicking on the `Web` button:
+
+![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
+
+Scroll down and click the large blue `Visit Website` button: 
+
+![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
-
-***
-
-# Introduction to the web wallet
-
-The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
-
-The web wallet may be launched by navigating to the site listed above and clicking on the "Web" button:
-
-![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
-
-Scroll down and click “Visit Website”: 
-
-![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
 Welcome to the Qtum web wallet! As shown below the left panel gives a menu with various options to create or restore a wallet and other actions. The top of the menu gives seven choices for creating or restoring a wallet. The bottom of the menu gives various operations and configuration choices. The center part of the wallet page presents forms for data entry, viewing and management of the wallet assets.
 
