@@ -9,7 +9,7 @@ There is no other URL being used for the web wallet, please be safe and verify t
 
 Welcome to the Qtum web wallet user documentation which will show 
 
-* Introduction to the web wallet
+* [Introduction to the Web Wallet](https://github.com/JB395/QtumMon/wiki#introduction-to-the-web-wallet)
 * How to generate a new wallet or restore addresses from other wallets
 * How to receive and send QTUM coins
 * How to send and receive QRC20 tokens
