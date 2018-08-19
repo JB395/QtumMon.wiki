@@ -1,1 +1,1 @@
-====== Qtum Web Wallet =====
+   
