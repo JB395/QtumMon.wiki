@@ -5,7 +5,7 @@ https://qtumwallet.org
 
 There is no other URL being used for the web wallet, please be safe and verify the green padlock with "Secure" in the URL field which validates the site:
 
-![0. Secure Site](https://i.imgur.com/yaCSQSu.jpg)
+![0. Secure Site](https://github.com/JB395/QtumMon/blob/master/Images/0.%20Secure%20EN.jpg)
 
 Welcome to the Qtum web wallet user documentation which will show 
 
