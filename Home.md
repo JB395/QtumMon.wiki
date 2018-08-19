@@ -64,7 +64,7 @@ Next click the large green button to download the Key File:
 
 ![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
-The Key File will download to your computer, save the file in a location you can find again and back up the file offline. The key file name will have a format like "1529379436736.txt" where the long number is the file creation time as unix epoch time in milliseconds. You will need this Key File and the password to reload the wallet. If you lose the Key File or password, the funds in your wallet will be lost.
+The Key File will download to your computer, save the file in a location you can find again and back up the file offline. The key file name will have a format like "1529379436736.txt" where the long number is the file creation time as Unix epoch time in milliseconds. You will need this Key File and the password to reload the wallet. If you lose the Key File or password, the funds in your wallet will be lost.
 
 The _View Wallet Info_ page will appear for your wallet where you can see:
 
