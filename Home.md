@@ -127,12 +127,12 @@ Save your key files in a safe known location, and back them up offline. The key 
 
 ### 7. Restore from Ledger
 
-To use your Ledger Nano S or Ledger Blue with Qtum, you will first need to run the Ledger Manager and install the Qtum app with these instructions:
+To use your Ledger Nano S or Ledger Blue with Qtum, for your Ledger you will first need to run the Ledger Manager and install the Qtum app with these instructions:
 https://support.ledgerwallet.com/hc/en-us/articles/115003776913-Install-and-use-Qtum-QTUM-
 
 ![13. Qtum App EN](https://i.imgur.com/th4IymV.jpg)
 
-On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN code and open the Qtum app, then click CONNECT:
+On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN code and open the Qtum app, then click "CONNECT":
 
 ![14. Restore from Ledger EN](https://i.imgur.com/1wSYpgR.jpg)
 
