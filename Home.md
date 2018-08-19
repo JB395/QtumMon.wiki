@@ -12,7 +12,7 @@ Welcome to the Qtum web wallet user documentation which will show
 * [Introduction to the Web Wallet](https://github.com/JB395/QtumMon/wiki#introduction-to-the-web-wallet)
 * [How to generate a new wallet or restore addresses from other wallets](https://github.com/JB395/QtumMon/wiki#generate-new-wallet---restore-wallet)
 * [How to receive and send QTUM coins](https://github.com/JB395/QtumMon/wiki#receive-and-send-qtum-coins)
-* [How to send and receive QRC20 tokens](https://github.com/JB395/QtumMon/wiki#send-and-receive-qrc20-tokens)
+* [How to receive and send QRC20 tokens](https://github.com/JB395/QtumMon/wiki#send-and-receive-qrc20-tokens)
 * [How to add a new QRC20 token to the wallet](https://github.com/JB395/QtumMon/wiki#adding-a-qrc20-token)
 * (future) [How to publish smart contracts](https://github.com/JB395/QtumMon/wiki#how-to-publish-smart-contracts)
 
