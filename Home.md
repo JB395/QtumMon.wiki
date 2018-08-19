@@ -97,7 +97,7 @@ After entering a new password you will see the View Wallet Info page. You may wa
 
 This choice allows restoring the wallet from a Wallet Input Format (WIF) private key such as from the web wallet, Qtum Core wallet or Qtum Electrum wallet. A WIF private key will be 52 characters long and has error checking and encoding (to reduce size) as compared with an original private key, which would be 64 hexadecimal characters.
 
-Select Restore from WIF, enter the private key and click "CONFIRM":
+Select Restore from WIF, paste in the private key and click "CONFIRM":
 
 ![9. Restore from WIF](https://i.imgur.com/UxnrajH.jpg)
 
