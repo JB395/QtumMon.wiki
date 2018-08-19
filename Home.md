@@ -56,7 +56,7 @@ There are 7 ways to generate or restore a wallet.
 
 ### 1. Generate New Wallet
 
-Now let's choose the first option on the screen above and click on "GENERATE NEW WALLET". Next we will enter a password which will be used to create a series of private keys provided by the web wallet. Write down a new long and strong password, enter the password and click "CONFIRM": 
+Now let's choose the first option on the menu screen above and click on the red **` GENERATE NEW WALLET `** button. Next you will enter a password which will be used to create a series of private keys. Write down a new long and strong password, enter the password and click the blue **` CONFIRM `** button: 
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
