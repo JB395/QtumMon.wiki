@@ -20,6 +20,9 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 ![Warning](https://i.imgur.com/ZGBb9u6.jpg)
 
+
+***
+
 # Introduction to the web wallet
 
 The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
