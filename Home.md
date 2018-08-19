@@ -56,7 +56,7 @@ There are 7 ways to generate or restore a wallet.
 
 ### 1. Generate New Wallet
 
-Now let's choose the first option on the menu screen above and click on the red **` GENERATE NEW WALLET `** button. Next you will enter a password which will be used to create a series of private keys. Write down a new long and strong password, enter the password and click the blue **` CONFIRM `** button: 
+Now let's choose the first option on the menu screen above and click on the red **` GENERATE NEW WALLET `** button. Next, you will enter a password which will be used to create a series of private keys. Write down a new long and strong password, enter the password and click the blue **` CONFIRM `** button: 
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
@@ -95,7 +95,7 @@ For the menu option **` Restore from Mnemonic `** you will enter the seed words 
 
 ![8. Enter Seed Words](https://i.imgur.com/DAU5res.jpg)
 
-After entering a new password you will see the _View Wallet Info_ page. Verify that the expected address was created. You may want to backup the wallet using the menu option **` Dump As Key File `**.
+After entering a new password you will see the _View Wallet Info_ page. Verify that the expected address was created. You may want to back up the wallet using the menu option **` Dump As Key File `**.
 
 ### 4. Restore from WIF
 
@@ -105,7 +105,7 @@ Copy the WIF private key from another wallet. Select the menu option **` Restore
 
 ![9. Restore from WIF](https://i.imgur.com/UxnrajH.jpg)
 
-The _View Wallet Info_ page will be displayed. Verify you restored the expected address. You may want to backup the wallet using the menu option **` Dump As Key File `**.
+The _View Wallet Info_ page will be displayed. Verify you restored the expected address. You may want to back up the wallet using the menu option **` Dump As Key File `**.
 
 ### 5. Restore from Mobile Wallet 
 
@@ -115,11 +115,11 @@ Select the menu option **` Restore from Mobile Wallet `** and enter the 12 seed 
 
 ![10. Restore from Mobile Wallet EN](https://i.imgur.com/4BS3jFi.jpg)
 
-Next choose the address to restore, it will probably be the top address row unless you were using multiple addresses on your mobile. If you don't see the correct address, reenter the seed words carefully. Click the green **` CHOOSE `** button for the desired address:
+Next, choose the address to restore, it will probably be the top address row unless you were using multiple addresses on your mobile. If you don't see the correct address, reenter the seed words carefully. Click the green **` CHOOSE `** button for the desired address:
 
 ![11. Choose Address EN](https://i.imgur.com/tUo4mGY.jpg)
 
-The _View Wallet Info_ page will be displayed. You may want to backup the wallet using the menu option **` Dump As Key File `**.
+The _View Wallet Info_ page will be displayed. You may want to back up the wallet using the menu option **` Dump As Key File `**.
 
 ### 6. Restore from Key File
 
@@ -160,7 +160,7 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 ### Receive
 
-You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with the same receive address. Using the menu option **` Dump as Key File `** and **` Restore from Key File `** is a safe way to do this. Using the menu option to restore from seed words to reopen the wallet is more risky because entering a typo for the seed words or password will create an unexpected random address. 
+You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with the same receive address. Using the menu option **` Dump as Key File `** and **` Restore from Key File `** is a safe way to do this. Using the menu option to restore from seed words to reopen the wallet is riskier because entering a typo for the seed words or password will create an unexpected random address. 
 
 On the _View Wallet Info_ page click on the blue address **` COPY `** button and then paste this address as the receiving address in the sending wallet or account, and then send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu option **` View Wallet Txs `** to see the receiving transaction: 
 
@@ -209,11 +209,11 @@ To send QRC20 tokens you must have sufficient QTUM coins in the address tied to 
 
 # Adding a QRC20 Token
 
-The web wallet will has built in capability for popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract information. For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy the contract _Address Hash_ field: 
+The web wallet will has built-in capability for popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract information. For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy the contract _Address Hash_ field: 
 
 ![26. Copy Address Hash EN](https://i.imgur.com/fW00puB.jpg)
 
-On the web wallet select the menu option **` Send `**, click the drop down next to "QTUM", scroll to the bottom of the the Coin/Token list and click the **` More... `** button:
+On the web wallet select the menu option **` Send `**, click the drop down next to "QTUM", scroll to the bottom of the Coin/Token list and click the **` More... `** button:
  
 ![27. Add QRC20 Token EN](https://i.imgur.com/PSCBSjP.jpg)
 
