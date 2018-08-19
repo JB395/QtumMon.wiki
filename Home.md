@@ -185,7 +185,7 @@ At the bottom of the screen you will see the green confirmation bar with a link 
 ![23. Successful send EN](https://i.imgur.com/fqqIIce.jpg)
 
 The _View Wallet Info_ page will display an _Unconfirmed balance_ for the amount being sent (+ fee). 
-After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction on the menu option _View Wallet Txs_ page.
+After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction using the menu option **` View Wallet Txs `**.
 
 ***
 
