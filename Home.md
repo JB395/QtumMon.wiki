@@ -24,11 +24,11 @@ Upon loading the web wallet, we get this very important warning, please take a f
 
 The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
 
-The web wallet may be launched by navigating to the site listed above and clicking on the "Web" botton.
+The web wallet may be launched by navigating to the site listed above and clicking on the "Web" button:
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
-Scroll down and click “Visit Website”. 
+Scroll down and click “Visit Website”: 
 
 ![B. Select Visit Website EN](https://i.imgur.com/yNLtnZR.jpg) 
 
@@ -52,11 +52,11 @@ There are 7 ways to generate or restore a wallet.
 
 ### 1. Generate New Wallet
 
-Now let's choose the first option and click on "GENERATE NEW WALLET". 
+Now let's choose the first option and click on "GENERATE NEW WALLET": 
 
 ![3. Enter Password](https://i.imgur.com/6cFzE2p.jpg)
 
-This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM. Next click the large green button to download the Key File.
+This is pretty straightforward, we will enter a password which will be used to create a series of private keys based on the seed words which will be provided by the web wallet. Write down a new long and strong password, enter the password and click CONFIRM. Next click the large green button to download the Key File:
 
 ![4. Download Key File](https://i.imgur.com/MPlJCXK.jpg)
 
@@ -97,7 +97,7 @@ After entering a new password you will see the View Wallet Info page. You may wa
 
 This choice allows restoring the wallet from a Wallet Input Format (WIF) private key such as from the web wallet, Qtum Core wallet or Qtum Electrum wallet. A WIF private key will be 52 characters long and has error checking and encoding (to reduce size) as compared with an original private key, which would be 64 hexadecimal characters.
 
-Select Restore from WIF, enter the private key and click CONFIRM.
+Select Restore from WIF, enter the private key and click CONFIRM:
 
 ![9. Restore from WIF](https://i.imgur.com/UxnrajH.jpg)
 
@@ -119,7 +119,7 @@ The View Wallet Info page will show. You may want to backup the wallet using Dum
 
 ### 6. Restore from Key File
 
-Click on Restore from Key File, UPLOAD, select the key file to upload and click Open. Enter your password and click CONFIRM. The View Wallet Info page will show.
+Click on Restore from Key File, UPLOAD, select the key file to upload and click Open. Enter your password and click CONFIRM. The View Wallet Info page will be displayed.
 
 ![12. Restore from Key File EN](https://i.imgur.com/xcaPvzh.jpg)
 
@@ -132,27 +132,25 @@ https://support.ledgerwallet.com/hc/en-us/articles/115003776913-Install-and-use-
 
 ![13. Qtum App EN](https://i.imgur.com/th4IymV.jpg)
 
-On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN code and open the Qtum app, then click CONNECT.
+On the web wallet click Restore from Ledger, plugin your Ledger, and on the Ledger enter the PIN code and open the Qtum app, then click CONNECT:
 
 ![14. Restore from Ledger EN](https://i.imgur.com/1wSYpgR.jpg)
 
-On the Restore from Ledger page, click on the green padlock icon to select the default path.
+On the Restore from Ledger page, click on the green padlock icon to select the default path:
 
 ![15. Choose Path Default EN](https://i.imgur.com/3IErrFG.jpg)
 
-On the Default path m/44’/88’/0’/0 page choose the address you want to use by clicking on the green padlock icon. This will probably be the top address unless you made other address choices in the Ledger Live wallet.
+On the "Default path m/44’/88’/0’/0 page" choose the address you want to use by clicking on the green padlock icon. This will probably be the top address unless you made other address choices in the Ledger Live wallet.
 
 ![16. Choose Address EN](https://i.imgur.com/2M4XSCb.jpg)
 
-The View Wallet Info page will show. Notice that using the Ledger there is not the option to see or copy the private key because the Ledger hardware wallet manages the private keys and does not send any to your computer. The Restore from Ledger option is not available for Testnet.
+The View Wallet Info page will be displayed. Notice that using the Ledger there is not the option to see or copy the private key because the Ledger hardware wallet manages the private keys and does not send any to your computer. The Restore from Ledger option is not available for Testnet.
 
 ![17. View Wallet Info EN](https://i.imgur.com/LiJRR7C.jpg)
 
-You can send QRC20 tokens to an address managed by the Ledger wallet, such as Ledger Live, but the Ledger wallet does not currently (August 2018) allow display or management of QRC20 tokens. You can use Restore from Ledger with the web wallet to display and manage QRC20 tokens held in your Ledger address, in which case the View Wallet Info page will show these tokens.
+You can send QRC20 tokens to an address managed by the Ledger wallet, such as Ledger Live, but the Ledger wallet does not currently (August 2018) allow display or management of QRC20 tokens. You can use Restore from Ledger with the web wallet to display and manage QRC20 tokens held in your Ledger address, in which case the View Wallet Info page will show these tokens:
 
 ![18. View Wallet Info QRC20 EN](https://i.imgur.com/w2L5VPS.jpg)
-
-
 
 # Receive and Send QTUM Coins
 
@@ -160,25 +158,25 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 You can receive coins for the web wallet by sending them to the address of the wallet. Before you send any coins to the wallet make sure you can close and reopen the wallet with that same receive address. Using Dump as Key File and Restore from Key File is a safe way to do this. Using Restore from seed words to reopen the wallet is more risky because entering a typo for the seed words or password will create an unexpected random address. 
 
-On the View Wallet Info page click on the address COPY button and then paste this address as the receiving address in the sending wallet or account, and send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu "View Wallet Txs" to see the receiving transaction. 
+On the View Wallet Info page click on the address COPY button and then paste this address as the receiving address in the sending wallet or account, and send the coins. Wait a few minutes for the next block to be published and reload the web wallet to see the new balance. You can also click on the menu "View Wallet Txs" to see the receiving transaction: 
 
 ![19. View Wallet Txs EN](https://i.imgur.com/xjIFSvx.jpg)
 
 ### Send
 
-From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you know a good value) and click CONFIRM.
+From your receiving wallet or account, copy the receiving address. On the web wallet menu, click "Send" and paste the receiving address into the “Address*” field, then enter the amount to send in the “Amount*” field. You can leave the Fee set at the default of 0.01 (or set a lower fee if you understand how to do this) and click CONFIRM:
 
 ![20. Send tokens EN](https://i.imgur.com/GpzinKD.jpg)
 
-The “Please enter address again (Double check)” page will show. Copy and paste the receiving address into the “Address” field and click CONFIRM.
+The “Please enter address again (Double check)” page will show. Copy and paste the receiving address into the “Address” field and click CONFIRM:
 
 ![21. Please enter address again... EN](https://i.imgur.com/db4zBHD.jpg)
 
-The “You are going to send…” page will show, click on CONFIRM.
+The “You are going to send…” page will show, click CONFIRM:
 
 ![22. You are going to send... EN](https://i.imgur.com/v3zoaka.jpg)
 
-At the bottom of the screen you will see the green confirmation bar with a link to show the transaction in the Explorer. 
+At the bottom of the screen you will see the green confirmation bar with a link to show the transaction in the Explorer: 
 
 ![23. Successful send EN](https://i.imgur.com/fqqIIce.jpg)
 
@@ -187,27 +185,27 @@ After the transaction is published in the next block you can reload the wallet t
 
 # Send and Receive QRC20 Tokens
 
-As with receiving QTUM coins, make sure you can back up the wallet using “Dump as Key File”, and then reopen to the same address using “Restore from Key File”.
+If you haven't done this, make sure you can back up the wallet using “Dump as Key File”, and then reopen to the same address using “Restore from Key File”.
 
 ### Receive QRC20 Tokens
 
-To receive QRC20 tokens, on the web wallet View Wallet Info page copy the Address by clicking the "COPY" button, paste this address into the sending wallet or exchange, and send the tokens. Note that like QTUM coins, QRC20 tokens are actually stored in the blockchain, and the wallet gives a way to manage the coins/tokens. After the next block publishes, reload the wallet to see the tokens:
+To receive QRC20 tokens, on the web wallet View Wallet Info page and copy the Address by clicking the "COPY" button, paste this address into the sending wallet or exchange, and send the tokens. After the next block publishes, reload the wallet to see the tokens:
 
 ![24. Receive QRC20 Tokens EN](https://i.imgur.com/pozYh4S.jpg)
 
 ### Send QRC20 Tokens
 
-To send QRC20 tokens you must have sufficient QTUM in the address tied to that token. The default fee for sending tokens is 0.00000040 gas price x 250,000 gas = 0.1 QTUM plus the default transaction fee of 0.01 QTUM, for a total fee of 0.11 QTUM. 
+To send QRC20 tokens you must have sufficient QTUM in the address tied to that token. The web wallet default fee for sending tokens is 0.00000040 gas price x 250,000 gas = 0.1 QTUM plus the default transaction fee of 0.01 QTUM, for a total fee of 0.11 QTUM. You can use these default values unless you understand how to set lower values, but don't worry, any excess gas will be refunded as a mined amount (the mined amount must mature for 500 blocks before it can be sent).
 
 ![25. Send QRC20 Token EN](https://i.imgur.com/ttRyUqK.jpg)
 
 # Adding a QRC20 Token
 
-The web wallet will automatically manage popular QRC20 tokens, and you can add additional tokens by entering the token’s smart contract address using the "More..." button at the bottom of the Coin/Token drop down:
+The web wallet will has management for popular QRC20 tokens built in, and you can add additional tokens by entering the token’s smart contract address using the "More..." button at the bottom of the Coin/Token drop down:
 
 ![26. Add QRC20 Token EN](https://i.imgur.com/PSCBSjP.jpg)
 
-For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract "Address Hash". The new token will persist for 30 days, after which you can add it again if needed.
+For example, if you want to add the XYZ token, find that token on the explorer qtum.info, copy and paste the contract "Address Hash". The new token will be saved in the web wallet for 30 days, after which you can add it again if needed.
 
 ![27. Copy Address Hash EN](https://i.imgur.com/fW00puB.jpg)
 
@@ -217,6 +215,3 @@ Paste this Address Hash into the "Token Contract Address" field and click Search
 
 The contract details should fill and, and you can click XXXXX to add the token to your wallet. 
 
-This short video shows how to add a QRC20 token.
-
-![29. How to add a QRC20 Token](https://imgur.com/qdD3Y0k)
