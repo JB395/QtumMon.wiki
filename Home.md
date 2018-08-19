@@ -87,7 +87,7 @@ Next you have to enter the seed words manually to confirm you have saved them. C
 
 ![7. Confirm Seed Words](https://i.imgur.com/1ClZwHq.jpg)
 
-Then you will see the _View Wallet Info_ page as shown above. You may want to download a backup Key File for the wallet using the menu option **` Dump as Key File `** which will give another way to restore the wallet as described in step 6 below.
+Then you will see the _View Wallet Info_ page as shown above. You may want to download a Key File for the wallet using the menu option **` Dump as Key File `** which will give another way to restore the wallet as described in step 6 below.
 
 ### 3. Restore from Mnemonic
 
