@@ -10,10 +10,10 @@ There is no other URL being used for the web wallet, please be safe and verify t
 Welcome to the Qtum web wallet user documentation which will show 
 
 * [Introduction to the Web Wallet](https://github.com/JB395/QtumMon/wiki#introduction-to-the-web-wallet)
-* How to generate a new wallet or restore addresses from other wallets
-* How to receive and send QTUM coins
-* How to send and receive QRC20 tokens
-* How to add a new QRC20 token to the wallet
+* [How to generate a new wallet or restore addresses from other wallets](https://github.com/JB395/QtumMon/wiki#generate-new-wallet---restore-wallet)
+* [How to receive and send QTUM coins](https://github.com/JB395/QtumMon/wiki#receive-and-send-qtum-coins)
+* [How to send and receive QRC20 tokens](https://github.com/JB395/QtumMon/wiki#send-and-receive-qrc20-tokens)
+* [How to add a new QRC20 token to the wallet](https://github.com/JB395/QtumMon/wiki#adding-a-qrc20-token)
 * (future) How to publish smart contracts
 
 Upon loading the web wallet, we get this very important warning, please take a few seconds and read it.
@@ -214,4 +214,8 @@ Paste this Address Hash into the "Token Contract Address" field and click Search
 ![28. Enter Address Hash EN](https://i.imgur.com/i8vYHE4.jpg)
 
 The contract details should fill and, and you can click XXXXX to add the token to your wallet. 
+
+# How to publish smart contracts
+
+(FUTURE)
 
