@@ -22,7 +22,7 @@ Welcome to the Qtum web wallet user documentation which will show
 
 The Qtum web wallet runs in your browser and connects to the Qtum network through a full node interface. The web wallet does not store your private keys so you must manage those with a downloaded Key File or seed words. This is completely your responsibility.
 
-The web wallet may be launched by navigating to the site listed above and clicking on the ` Web ` button:
+The web wallet may be launched by navigating to the site listed above and clicking on the `  **Web**  ` button:
 
 ![A. Select Web Wallet EN](https://i.imgur.com/jE89N81.jpg)
 
