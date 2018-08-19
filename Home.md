@@ -213,15 +213,15 @@ The web wallet will has built in capability for popular QRC20 tokens, and you ca
 
 ![27. Copy Address Hash EN](https://i.imgur.com/fW00puB.jpg)
 
-On the web wallet select the menu option **' Send `**, click the drop down next to "QTUM", scroll to the bottom of the the Coin/Token list and click the **` More... `** button:
+On the web wallet select the menu option **` Send `**, click the drop down next to "QTUM", scroll to the bottom of the the Coin/Token list and click the **` More... `** button:
  
 ![26. Add QRC20 Token EN](https://i.imgur.com/PSCBSjP.jpg)
 
-Paste this Address Hash copied from the Explorer into the _Token Contract Address_ field and click the blue **` SEARCH`** button:
+Paste this Address Hash copied from the Explorer into the _Token Contract Address_ field and click the blue **` SEARCH `** button:
 
 ![28. Enter Address Hash EN](https://i.imgur.com/i8vYHE4.jpg)
 
-The contract details should be displayed on the "Token" page, verify and click the **` CONFIRM ~** button to add this token to your wallet. The new token will be available in the wallet for 30 days, after which you can add it again if needed. 
+The contract details should be displayed on the _Token_ page, verify and click the **` CONFIRM `** button to add this token to your wallet. The new token will be available in the wallet for 30 days, after which you can add it again if needed. 
 
 ***
 
