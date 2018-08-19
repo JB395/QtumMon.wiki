@@ -213,7 +213,7 @@ Paste this Address Hash into the "Token Contract Address" field and click Search
 
 ![28. Enter Address Hash EN](https://i.imgur.com/i8vYHE4.jpg)
 
-The contract details should fill and, and you can click XXXXX to add the token to your wallet. 
+The contract details should be displayed on the "Token" page, verify and click "CONFIRM" to add this token to your wallet. 
 
 # How to publish smart contracts
 
