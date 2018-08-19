@@ -38,6 +38,8 @@ Welcome to the Qtum web wallet! As shown below the left panel gives a menu with 
 
 The menu “Settings” will allow selection of language and setting the wallet to work on Mainnet or Testnet. Select the desired network **before** restoring a wallet or entering a password.
 
+***
+
 # Generate New Wallet - Restore Wallet
 
 There are 7 ways to generate or restore a wallet.
@@ -154,6 +156,8 @@ You can send QRC20 tokens to an address managed by the Ledger wallet, such as Le
 
 ![18. View Wallet Info QRC20 EN](https://i.imgur.com/PFktEEy.jpg)
 
+***
+
 # Receive and Send QTUM Coins
 
 ### Receive
@@ -185,6 +189,8 @@ At the bottom of the screen you will see the green confirmation bar with a link 
 The View Wallet Info page will display an Unconfirmed balance for the amount (+ fee) being sent. 
 After the transaction is published in the next block you can reload the wallet to see the updated balance and also see the transaction in the “View Wallet Txs” page.
 
+***
+
 # Send and Receive QRC20 Tokens
 
 If you haven't done this, make sure you can back up the wallet using “Dump as Key File”, and then reopen to the same address using “Restore from Key File”.
@@ -201,6 +207,8 @@ To send QRC20 tokens you must have sufficient QTUM in the address tied to that t
 
 ![25. Send QRC20 Token EN](https://i.imgur.com/ttRyUqK.jpg)
 
+***
+
 # Adding a QRC20 Token
 
 The web wallet will has management for popular QRC20 tokens built in, and you can add additional tokens by entering the token’s smart contract address using the "More..." button at the bottom of the Coin/Token drop down:
@@ -216,6 +224,8 @@ Paste this Address Hash into the "Token Contract Address" field and click Search
 ![28. Enter Address Hash EN](https://i.imgur.com/i8vYHE4.jpg)
 
 The contract details should be displayed on the "Token" page, verify and click "CONFIRM" to add this token to your wallet. 
+
+***
 
 # How to Publish Smart Contracts
 
